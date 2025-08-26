@@ -33,7 +33,7 @@ Se agregó una nueva sección de pagos que incluye:
 ### 3. Endpoints del Backend
 
 #### `/api/cobro` (POST)
-**Archivo:** `src/app/api/cobro/route.ts`
+**Archivo:** `src/app/api/cobrook/route.ts`
 
 - **Propósito:** Iniciar y validar transacciones antes de la redirección
 - **Validaciones:**
